@@ -1,3 +1,4 @@
+import { viagem } from "../../services/http/mapeadores/planejamento";
 import type { EstiloViagem } from "./destino";
 
 /** Dados do rascunho: origem, destino, período, passageiros e preferências. */

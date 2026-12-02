@@ -36,6 +36,7 @@ function FinanceiroDaReserva({ codigo }: Readonly<{ codigo: string }>) {
   const [description, setDescription] = useState('');
   const [value, setValue] = useState('');
 
+
   useEffect(() => {
     let ativo = true;
     // Uma única consulta retorna o preço confirmado, o orçamento e as despesas.

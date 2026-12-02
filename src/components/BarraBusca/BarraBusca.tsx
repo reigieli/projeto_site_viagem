@@ -45,14 +45,19 @@ export function BarraBusca({
       <div className="barra-busca__grupo">
         <label className="barra-busca__campo">
           <span className="barra-busca__rotulo">Origem</span>
-          <input
+          <select
             className="barra-busca__entrada"
             name="origem"
             defaultValue={valoresIniciais.origem}
             required
-            maxLength={200}
             disabled={salvando}
-          />
+          >
+            {destinos.map((d) => (
+              <option key={d.id} value={d.id}>
+                {d.city}, {d.country}
+              </option>
+            ))}
+          </select>
         </label>
       </div>
       <div className="barra-busca__grupo">

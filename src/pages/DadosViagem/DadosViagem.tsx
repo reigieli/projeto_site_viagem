@@ -56,11 +56,16 @@ function FormularioViagem({
           <Grid colunas={2}>
             <label className="dados-viagem__campo">
               <span className="dados-viagem__rotulo">Cidade de origem</span>
-              <input className="dados-viagem__entrada"
+              <select className="dados-viagem__entrada"
                 disabled={salvando}
-                required
                 value={viagem.origin}
-                onChange={(e) => setViagem({ ...viagem, origin: e.target.value })} />
+                onChange={(e) =>
+                  setViagem({ ...viagem, origin: e.target.value })
+                }>{reserva.destinations.map((d) => (
+                  <option key={d.id} value={d.id}>
+                    {d.city} — {d.country}
+                  </option>
+                ))}</select>
             </label>
             <label className="dados-viagem__campo">
               <span className="dados-viagem__rotulo">Destino</span>
